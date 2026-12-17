@@ -1,0 +1,27 @@
+{
+  "name": "テイシュツショルイ｜保護者から集める書類の提出状況",
+  "short_name": "テイシュツショルイ",
+  "description": "書類：名前・締め切り・対象（全員／該当者：アレルギーがある・自転車通学・申請する人）・渡す先（保健室・事務・担任・教頭）・よくある不備（記入もれ・印・写真・裏面・日付）。学級：名簿（番号・氏名）、学級をえらんで表に。表：子ども×書類のマス、",
+  "id": "/teishutsu-shorui/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
